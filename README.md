@@ -90,12 +90,12 @@ Endpoint: /api/points
 ## Regras de negócio
 
 - Nome, latitude e longitude são campos obrigatórios.
-- O nome não pode estar vazio ou conter apenas espaços.
+- O nome não pode estar vazio ou conter apenas espaços
 - Não é permitido cadastrar pontos com nomes duplicados.
 - A latitude deve estar entre -90 e 90.
 - A longitude deve estar entre -180 e 180.
 - Os espaços no início e no final dos textos são removidos.
-- O ponto precisa existir para ser alterado ou excluído.
+- O ponto precisa existir para ser alterado ou excluído
 - Um ponto pode manter seu próprio nome durante uma alteração.
 
 ## Códigos de resposta HTTP
